@@ -1,0 +1,10 @@
+streamlit
+tensorflow
+tensorflow_hub
+numpy
+matplotlib
+pillow
+torch
+requests
+opencv-python
+setuptools
